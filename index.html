@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f6">
+  <meta name="description" content="Wannafly 小站导航：从 XCPC 做题、赛事统计，到地图、AI 与算竞故事。13 个小站，一起认真做题，也认真玩。">
+  <meta property="og:title" content="Wannafly · 好奇心的传送门">
+  <meta property="og:description" content="认真做题，也认真玩。我的 13 个小站，都在这里。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://code92007.github.io/">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://code92007.github.io/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Wannafly · 好奇心的传送门</title>
+  <script>
+    document.documentElement.classList.add('js');
+  </script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#explore">跳到小站导航</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs><symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 6V2H8" /><path d="M15 11v2" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="M20 16a2 2 0 0 1-2 2H8.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 4 20.286V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z" /><path d="M9 11v2" /></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3" /><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /><circle cx="18" cy="5" r="3" /></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14" /><path d="M16 12h2" /><path d="M16 8h2" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /><path d="M6 12h2" /><path d="M6 8h2" /></symbol><symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2" /><path d="M14 2v2" /><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" /><path d="M6 2v2" /></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978" /><path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978" /><path d="M18 9h1.5a1 1 0 0 0 0-5H18" /><path d="M4 22h16" /><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" /><path d="M6 9H4.5a1 1 0 0 1 0-5H6" /></symbol><symbol id="i-landmark" viewBox="0 0 24 24"><path d="M10 18v-7" /><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z" /><path d="M14 18v-7" /><path d="M18 18v-7" /><path d="M3 22h18" /><path d="M6 18v-7" /></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M12 16v5" /><path d="M16 14v7" /><path d="M20 10v11" /><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" /><path d="M4 18v3" /><path d="M8 14v7" /></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></symbol><symbol id="i-ghost" viewBox="0 0 24 24"><path d="M9 10h.01" /><path d="M15 10h.01" /><path d="M12 2a8 8 0 0 0-8 8v12l3-3 2.5 2.5L12 19l2.5 2.5L17 19l3 3V10a8 8 0 0 0-8-8z" /></symbol><symbol id="i-notebook" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" /><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></symbol><symbol id="i-telescope" viewBox="0 0 24 24"><path d="m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44" /><path d="m13.56 11.747 4.332-.924" /><path d="m16 21-3.105-6.21" /><path d="M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z" /><path d="m6.158 8.633 1.114 4.456" /><path d="m8 21 3.105-6.21" /><circle cx="12" cy="13" r="2" /></symbol><symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1" /><rect width="7" height="7" x="14" y="3" rx="1" /><rect width="7" height="7" x="14" y="14" rx="1" /><rect width="7" height="7" x="3" y="14" rx="1" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></symbol><symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /><path d="M20 2v4" /><path d="M22 4h-4" /><circle cx="4" cy="20" r="2" /></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></symbol><symbol id="i-terminal" viewBox="0 0 24 24"><path d="M12 19h8" /><path d="m4 17 6-6-6-6" /></symbol><symbol id="i-command" viewBox="0 0 24 24"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3" /></symbol><symbol id="i-sheep" viewBox="0 0 24 24"><path d="M6 17a4 4 0 0 1-2-7 3 3 0 0 1 3-4 4 4 0 0 1 7 0 3 3 0 0 1 3 4M7 17v4m6-4v4M4 13H2" /><path d="M14 11c0-2 2-4 4-3l3 1-1 3v4a3 3 0 0 1-6 0zM14 17H6" /><path d="M18 12h.01" /></symbol><symbol id="i-melon" viewBox="0 0 24 24"><path d="M3 7a9 9 0 0 0 18 0zM6 7a6 6 0 0 0 12 0M9 10v.5m6-.5v.5m-3 2v.5M16 4l1-2" /></symbol><symbol id="i-dice" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" /><path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01" stroke-width="2.6" /></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7M15 22v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.9A5.4 5.4 0 0 0 18.8 5 5 5 0 0 0 18.7 1S17.5.6 14.9 2.5a13.4 13.4 0 0 0-6.9 0C5.4.6 4.2 1 4.2 1A5 5 0 0 0 4.1 5a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.2 6.6 6.2 6.9a3.4 3.4 0 0 0-.9 2.5V22" /></symbol></defs></svg>
+  <header class="header container">
+    <a href="./" class="brand" aria-label="Wannafly 导航首页">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m5 13 23-8-8 23-5-10-10-5Zm10 5 7-7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="25" r="1.3" fill="#ccdda5"/></svg></span>
+      <span class="brand-name">Wannafly<span style="color:#9caf83">.</span></span><span class="brand-note">好奇心的传送门</span>
+    </a>
+    <div class="header-right">
+      <nav class="header-nav" aria-label="主导航"><a class="active" href="#explore">发现小站</a><a href="#about">关于这里</a></nav>
+      <div class="header-actions">
+        <a class="icon-button" href="https://github.com/Code92007" target="_blank" rel="noopener noreferrer" aria-label="Code92007 的 GitHub（在新标签页打开）" title="去 GitHub 看看"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> 一些认真做的，和好玩的。</div>
+        <h1 id="hero-title">认真做题，<br>也认真<span class="hero-word">玩。</span></h1>
+        <p class="hero-description"><span>这里装着我的算法日常、奇思妙想，还有一点不务正业。</span><span>13 个小站，随时出发，总有一处值得停留。</span></p>
+        <div class="hero-bottom"><a class="explore-button" href="#explore">出发，逛逛小站<svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a class="random-link js-only" id="random-site" href="https://cf-tuxun.wannafly.cn/" target="_blank" rel="noopener noreferrer" aria-label="随机打开一个小站（在新标签页打开）"><svg class="icon" aria-hidden="true"><use href="#i-dice"></use></svg>随便逛逛</a></div>
+      </div>
+      <div class="hero-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330" fill="none" aria-hidden="true">
+  <defs>
+    <pattern id="dot-grid" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#8a9c80" opacity=".25"/></pattern>
+    <filter id="paper-shadow" x="-35%" y="-35%" width="180%" height="180%"><feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#53694a" flood-opacity=".1"/></filter>
+  </defs>
+  <ellipse class="art-wash" cx="258" cy="166" rx="171" ry="139" fill="#eaf0e5"/>
+  <rect x="53" y="24" width="397" height="276" fill="url(#dot-grid)"/>
+  <ellipse class="art-orbit" cx="252" cy="169" rx="216" ry="95" transform="rotate(-20 252 169)" stroke="#bdceb1" stroke-dasharray="4 6"/>
+  <path d="m428 83 7-3m-2 11 6 3M84 197l-7 2m6-11-4-4" stroke="#a5b795" stroke-width="2" stroke-linecap="round"/>
+  <g class="floating" filter="url(#paper-shadow)">
+    <g transform="rotate(-7 244 157)">
+      <rect x="122" y="75" width="236" height="167" rx="13" fill="#fffdf8" stroke="#dce3d5" stroke-width="1.5"/>
+      <path d="M122 108h236" stroke="#e8ebdf"/>
+      <circle cx="140" cy="92" r="3" fill="#e4b4a8"/><circle cx="151" cy="92" r="3" fill="#e7d69c"/><circle cx="162" cy="92" r="3" fill="#bdd2a9"/>
+      <text x="292" y="96" fill="#a6ae9f" font-family="monospace" font-size="9">hello.world</text>
+      <path d="m143 132 4 4-4 4" stroke="#a6b29a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="158" y="142" fill="#8c77b3" font-family="monospace" font-size="13">while <tspan fill="#52654c">(curious) {</tspan></text>
+      <text x="173" y="167" fill="#58886d" font-family="monospace" font-size="13">explore<tspan fill="#52654c">();</tspan></text>
+      <text x="158" y="192" fill="#52654c" font-family="monospace" font-size="13">}</text>
+      <path d="M143 221h40m6 0h22" stroke="#d6decf" stroke-width="3" stroke-linecap="round"/>
+      <rect x="283" y="213" width="54" height="14" rx="7" fill="#e8f0e0"/>
+      <circle cx="293" cy="220" r="2" fill="#83a975"/><text x="300" y="223" fill="#78966b" font-size="7" font-family="monospace">running</text>
+    </g>
+  </g>
+  <g class="floating floating-late" filter="url(#paper-shadow)">
+    <g transform="rotate(9 384 103)">
+      <rect x="346" y="65" width="74" height="74" rx="19" fill="#faf4e5" stroke="#eadfc5"/>
+      <path d="M366 93h26v16a8 8 0 0 1-8 8h-10a8 8 0 0 1-8-8V93Zm26 2h4a7 7 0 0 1 0 14h-4m-21-24v-4m8 4v-6m8 6v-4" stroke="#b49b5e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g class="floating floating-late" filter="url(#paper-shadow)">
+    <g transform="rotate(6 141 244)">
+      <rect x="66" y="222" width="153" height="43" rx="12" fill="#efedf9" stroke="#ded9ef"/>
+      <circle cx="88" cy="243" r="9" fill="#d9d2ee"/><path d="m84 243 3 3 5-6" stroke="#8c7caa" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="105" y="248" fill="#8a79a9" font-size="13" font-family="monospace" font-weight="600">Accepted!</text>
+    </g>
+  </g>
+  <g class="floating" filter="url(#paper-shadow)">
+    <g transform="rotate(14 376 248)">
+      <rect x="339" y="211" width="74" height="74" rx="21" fill="#fcf0ed" stroke="#efdbd6"/>
+      <path d="M352 238a24 24 0 0 0 48 0Z" fill="#d8e4ba" stroke="#8da77a" stroke-width="1.5"/>
+      <path d="M357 238a19 19 0 0 0 38 0Z" fill="#e8aba4"/>
+      <path d="M367 243v3m9 3v3m9-9v3" stroke="#8f6c65" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="rotate(-12 86 109)"><path d="m64 106 47-18-16 45-9-18-22-9Z" fill="#d8e4c8" stroke="#779567" stroke-width="1.6" stroke-linejoin="round"/><path d="m86 115 15-16" stroke="#779567" stroke-width="1.6" stroke-linecap="round"/></g>
+  <path d="M80 133c-11 7-18 10-25 8" stroke="#9caf8d" stroke-dasharray="3 4" stroke-linecap="round"/>
+  <path d="m298 36 2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Zm153 158 2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#a8bb91"/>
+  <circle cx="228" cy="286" r="3" fill="#d5bc8a"/><circle cx="408" cy="169" r="3" fill="#c4b3d7"/>
+  <text class="art-caption" x="225" y="314" fill="#91a184" font-size="9" font-family="monospace" letter-spacing="1.4">STAY CURIOUS. KEEP EXPLORING.</text>
+</svg></div>
+    </section>
+    <div class="explore" id="explore">
+      <div class="toolbar js-only">
+        <div class="filters" role="group" aria-label="小站分类">
+          <button class="filter" data-filter="all" type="button" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg>全部<span class="filter-count">13</span></button>
+          <button class="filter" data-filter="practice" type="button" aria-pressed="false">做题<span class="filter-count">5</span></button>
+          <button class="filter" data-filter="stats" type="button" aria-pressed="false">统计<span class="filter-count">3</span></button>
+          <button class="filter" data-filter="fun" type="button" aria-pressed="false">娱乐<span class="filter-count">5</span></button>
+          <span class="filter-divider" aria-hidden="true"></span>
+          <button class="filter" data-filter="favorites" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>收藏<span class="filter-count" id="favorites-count">0</span></button>
+        </div>
+        <div class="search" role="search"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><label class="sr-only" for="site-search">搜索小站、标签或关键词</label><input type="search" id="site-search" placeholder="找个小站，开启传送…" autocomplete="off" spellcheck="false"><kbd id="search-shortcut" aria-hidden="true">/</kbd><button type="button" class="clear-search" id="clear-search" aria-label="清空搜索" hidden><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></button></div>
+      </div>
+      <p class="results-line" id="results-line" role="status" aria-live="polite" hidden></p>
+      
+      <section class="category" id="practice" aria-labelledby="practice-heading">
+        <div class="category-heading"><div class="category-title"><span class="category-index" aria-hidden="true">01</span><h2 id="practice-heading">XCPC 做题</h2><span class="category-subtitle">把灵光一闪，变成 Accepted。</span></div><span class="section-count">5 个小站</span></div>
+        <div class="site-grid" data-visible="5">
+          <article class="site-card purple" data-id="cf-bot" data-category="practice" data-keywords="口胡bot cf codeforces qq 机器人">
+            <a class="card-link" href="https://cf-bot.wannafly.cn/" target="_blank" rel="noopener noreferrer" aria-label="口胡 bot（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-bot"></use></svg></span><div><h3>口胡 bot</h3><span class="site-domain">cf-bot.wannafly.cn</span></div></div>
+              <p class="card-description">和 bot 聊聊解题思路，让每一次口胡都有回响。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">思路碰撞</span><span class="tag">Codeforces</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏口胡 bot" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card mint" data-id="tijing" data-category="practice" data-keywords="tijing 题径 题单">
+            <a class="card-link" href="https://tijing.wannafly.cn/" target="_blank" rel="noopener noreferrer" aria-label="题径（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"></use></svg></span><div><h3>题径</h3><span class="site-domain">tijing.wannafly.cn</span></div></div>
+              <p class="card-description">沿着一份好题单，找到下一道值得思考的题。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">题单</span><span class="tag">训练路线</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏题径" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card blue" data-id="csp" data-category="practice" data-keywords="csp c++ cpp 代码92007">
+            <a class="card-link" href="https://code92007.github.io/csp/" target="_blank" rel="noopener noreferrer" aria-label="CSP 题解（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg></span><div><h3>CSP 题解</h3><span class="site-domain">github.io / csp</span></div></div>
+              <p class="card-description">按场次与算法梳理题解，把每一道题读明白。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">CSP</span><span class="tag">题解手记</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏CSP 题解" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card orange" data-id="yawn-sean" data-category="practice" data-keywords="yawn sean daily cf 小羊 肖恩">
+            <a class="card-link" href="https://code92007.github.io/yawn-sean-daily-cf/" target="_blank" rel="noopener noreferrer" aria-label="小羊肖恩每日一题（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-sheep"></use></svg></span><div><h3>小羊肖恩每日一题</h3><span class="site-domain">github.io / yawn-sean-daily-cf</span></div></div>
+              <p class="card-description">跟着小羊每天练一道，慢慢积攒解题的直觉。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">每日一题</span><span class="tag">Codeforces</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏小羊肖恩每日一题" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card yellow" data-id="lingcha" data-category="practice" data-keywords="lingcha daily 灵茶 山艾府 0x3f">
+            <a class="card-link" href="https://code92007.github.io/lingcha-daily" target="_blank" rel="noopener noreferrer" aria-label="灵茶山艾府每日一题（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-coffee"></use></svg></span><div><h3>灵茶山艾府每日一题</h3><span class="site-domain">github.io / lingcha-daily</span></div></div>
+              <p class="card-description">来一杯灵茶，再来一道题。日拱一卒，也是一种浪漫。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">每日一题</span><span class="tag">灵茶の试炼</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏灵茶山艾府每日一题" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+        </div>
+      </section>
+      <section class="category" id="stats" aria-labelledby="stats-heading">
+        <div class="category-heading"><div class="category-title"><span class="category-index" aria-hidden="true">02</span><h2 id="stats-heading">XCPC 统计</h2><span class="category-subtitle">每一份努力，都有迹可循。</span></div><span class="section-count">3 个小站</span></div>
+        <div class="site-grid" data-visible="3">
+          <article class="site-card yellow" data-id="xcpcboard" data-category="stats" data-keywords="icpc ccpc board 排名 统计">
+            <a class="card-link" href="https://xcpcboard.wannafly.cn" target="_blank" rel="noopener noreferrer" aria-label="XCPCBoard（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-trophy"></use></svg></span><div><h3>XCPCBoard</h3><span class="site-domain">xcpcboard.wannafly.cn</span></div></div>
+              <p class="card-description">从榜单出发，看看 XCPC 赛场上的那些名字。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">赛事榜单</span><span class="tag">XCPC</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏XCPCBoard" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card blue" data-id="dlut-cpc" data-category="stats" data-keywords="dlut cpc 大连理工大学 大工墙">
+            <a class="card-link" href="https://dlut-cpc.wannafly.cn/" target="_blank" rel="noopener noreferrer" aria-label="CPC 大工墙（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-landmark"></use></svg></span><div><h3>CPC 大工墙</h3><span class="site-domain">dlut-cpc.wannafly.cn</span></div></div>
+              <p class="card-description">大工 CPC 的成绩、成员，还有一起走过的日子。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">大连理工</span><span class="tag">竞赛档案</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏CPC 大工墙" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card mint" data-id="oj-wall" data-category="stats" data-keywords="oj train wall 提交 训练墙">
+            <a class="card-link" href="https://oj-train-wall.wannafly.cn/" target="_blank" rel="noopener noreferrer" aria-label="OJ 训练墙（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"></use></svg></span><div><h3>OJ 训练墙</h3><span class="site-domain">oj-train-wall.wannafly.cn</span></div></div>
+              <p class="card-description">把训练留下的足迹，拼成一面看得见的成长墙。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">训练记录</span><span class="tag">成长可视化</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏OJ 训练墙" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+        </div>
+      </section>
+      <section class="category" id="fun" aria-labelledby="fun-heading">
+        <div class="category-heading"><div class="category-title"><span class="category-index" aria-hidden="true">03</span><h2 id="fun-heading">灵感与娱乐</h2><span class="category-subtitle">代码之外，还有一整个有趣的世界。</span></div><span class="section-count">5 个小站</span></div>
+        <div class="site-grid" data-visible="5">
+          <article class="site-card mint" data-id="tuheng" data-category="fun" data-keywords="tuheng tripwise 地图 路线 出行 旅游">
+            <a class="card-link" href="https://tuheng.wannafly.cn/" target="_blank" rel="noopener noreferrer" aria-label="途衡（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg></span><div><h3>途衡</h3><span class="site-domain">tuheng.wannafly.cn</span></div></div>
+              <p class="card-description">不只比较怎么到达，也关心这一路走得舒不舒服。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">出行体验</span><span class="tag">弱智版高德</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏途衡" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card purple" data-id="moyu" data-category="fun" data-keywords="moyu 墨语 qq bot 幽幽子">
+            <a class="card-link" href="https://code92007.github.io/moyu/" target="_blank" rel="noopener noreferrer" aria-label="墨语（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-ghost"></use></svg></span><div><h3>墨语</h3><span class="site-domain">github.io / moyu</span></div></div>
+              <p class="card-description">QQ bot 幽幽子的小天地，来和文字打个照面。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">QQ Bot</span><span class="tag">幽幽子</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏墨语" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card pink" data-id="ai-math" data-category="fun" data-keywords="ai math frontier 西瓜 数学 算法 人工智能">
+            <a class="card-link" href="https://code92007.github.io/ai-math-frontier/" target="_blank" rel="noopener noreferrer" aria-label="AI 西瓜田（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-melon"></use></svg></span><div><h3>AI 西瓜田</h3><span class="site-domain">github.io / ai-math-frontier</span></div></div>
+              <p class="card-description">围观 AI 挑战数学与算法难题，来瓜田看看新进展。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">AI 前沿</span><span class="tag">数学探索</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏AI 西瓜田" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card orange" data-id="chronicle" data-category="fun" data-keywords="algorithm chronicle 算法竞赛 历史 吃瓜 年表">
+            <a class="card-link" href="https://code92007.github.io/algorithm-chronicle/" target="_blank" rel="noopener noreferrer" aria-label="算竞纪事（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-notebook"></use></svg></span><div><h3>算竞纪事</h3><span class="site-domain">github.io / algorithm-chronicle</span></div></div>
+              <p class="card-description">翻翻 XCPC 的岁月史书，也收集赛场内外的瓜。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">XCPC 往事</span><span class="tag">吃瓜集锦</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏算竞纪事" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+          <article class="site-card blue" data-id="cf-tuxun" data-category="fun" data-keywords="cf tuxun 图寻 猜题 游戏 codeforces">
+            <a class="card-link" href="https://cf-tuxun.wannafly.cn/" target="_blank" rel="noopener noreferrer" aria-label="Codeforces 版图寻（在新标签页打开）">
+              <div class="card-top"><span class="site-icon"><svg class="icon" aria-hidden="true"><use href="#i-compass"></use></svg></span><div><h3>Codeforces 版图寻</h3><span class="site-domain">cf-tuxun.wannafly.cn</span></div></div>
+              <p class="card-description">换个姿势打开 Codeforces，看看你的识题雷达有多准。</p>
+              <div class="card-bottom"><div class="tags"><span class="tag">识题挑战</span><span class="tag">Codeforces</span></div><svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></div>
+            </a>
+            <button class="favorite-button js-only" type="button" aria-pressed="false" aria-label="收藏Codeforces 版图寻" title="收藏小站"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></button>
+          </article>
+        </div>
+      </section>
+      <div class="empty-state" id="empty-state" hidden><div class="empty-icon"><svg class="icon" aria-hidden="true"><use href="#i-telescope"></use></svg></div><h2 id="empty-title">还没找到这个小站</h2><p id="empty-description">换个关键词试试，或者回到全部小站逛一逛。</p><button class="reset-button" id="reset-filters" type="button">看看全部小站</button></div>
+      <p class="collection-note js-only"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>点亮卡片上的星星，把常去的小站留在这里 · 收藏保存在当前浏览器</p>
+      <noscript><p class="no-js-note">所有小站都可直接访问；启用 JavaScript 后，还可以搜索、筛选和收藏。</p></noscript>
+    </div>
+  </main>
+  <footer class="footer container" id="about">
+    <div class="footer-left"><span class="footer-flower" aria-hidden="true">✳</span><div><p><strong>保持好奇，继续往前。</strong></p><p class="tiny">A little corner of the internet, made with curiosity.</p></div></div>
+    <div class="footer-right"><p>Wannafly · <a href="https://github.com/Code92007" target="_blank" rel="noopener noreferrer">Code92007 ↗</a></p><p class="tiny"><a href="https://github.com/Code92007/Code92007.github.io" target="_blank" rel="noopener noreferrer">查看源码</a> · 13 个小站，持续生长</p></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
